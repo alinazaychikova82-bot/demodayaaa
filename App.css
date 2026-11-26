@@ -1,0 +1,290 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f4f1;
+  color: #292522;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: #fff;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.navbar h1 {
+  font-size: 24px;
+  margin: 0;
+  color: #b95235;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.navbar nav button {
+  border: none;
+  background: transparent;
+  padding: 10px 15px;
+  border-radius: 10px;
+  color: #555;
+}
+
+.navbar nav button.active {
+  background: #f1dfd6;
+  color: #a8442b;
+  font-weight: bold;
+}
+
+.hero {
+  margin: 30px auto;
+  width: 86%;
+  padding: 50px 35px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #f3dfd3, #e8c6b3);
+}
+
+.hero-label {
+  color: #a64c32;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero h2 {
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.hero p {
+  max-width: 550px;
+  line-height: 1.7;
+  color: #63554d;
+}
+
+.random-button,
+.random-card button {
+  border: none;
+  background: #b95235;
+  color: white;
+  padding: 14px 20px;
+  border-radius: 10px;
+  margin-top: 15px;
+  transition: 0.2s;
+}
+
+.random-button:hover,
+.random-card button:hover {
+  background: #923d28;
+}
+
+.catalog {
+  width: 86%;
+  margin: 40px auto;
+}
+
+.catalog h2 {
+  font-size: 28px;
+}
+
+.search {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: white;
+  margin: 20px 0;
+  outline: none;
+}
+
+.search:focus {
+  border-color: #b95235;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.filters label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.filters select {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: white;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.movie-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid #eee;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.movie-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+}
+
+.movie-image {
+  min-height: 160px;
+  background: linear-gradient(135deg, #f1d8ca, #e8c2ac);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.movie-image span {
+  font-size: 65px;
+}
+
+.movie-info {
+  padding: 18px;
+}
+
+.movie-mood {
+  font-size: 12px;
+  color: #b95235;
+  font-weight: bold;
+}
+
+.movie-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.movie-title-row h3 {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.rating {
+  font-size: 13px;
+  white-space: nowrap;
+  margin-top: 12px;
+}
+
+.movie-info > p {
+  font-size: 13px;
+  color: #777;
+}
+
+.description {
+  line-height: 1.6;
+}
+
+.genre-tag {
+  display: inline-block;
+  padding: 6px 10px;
+  background: #f3e9e3;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.favorite-button {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  background: #b95235;
+  color: white;
+  margin-top: 18px;
+}
+
+.favorite-button:hover {
+  background: #923d28;
+}
+
+.random-result {
+  width: 86%;
+  margin: 30px auto;
+}
+
+.random-card {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  border: 1px solid #eee;
+}
+
+.random-card h2 {
+  margin-top: 10px;
+}
+
+.movie-emoji {
+  font-size: 45px;
+}
+
+.empty {
+  text-align: center;
+  padding: 40px;
+  color: #777;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  color: #777;
+  background: white;
+  margin-top: 50px;
+}
+
+@media (max-width: 600px) {
+  .hero h2 {
+    font-size: 28px;
+  }
+
+  .hero {
+    padding: 30px 20px;
+  }
+
+  .navbar {
+    padding: 20px;
+  }
+
+  .catalog,
+  .hero,
+  .random-result {
+    width: 92%;
+  }
+}
